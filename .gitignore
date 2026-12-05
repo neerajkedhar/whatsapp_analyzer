@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+data/*.txt
+!data/sample_chat.txt
+!data/chats.txt
