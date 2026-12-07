@@ -1,0 +1,695 @@
+{
+  "stats": {
+    "Rithika@atl": {
+      "message_count": 372,
+      "media_count": 74,
+      "avg_words_per_message": 3.7
+    },
+    "Neeraj kedhara": {
+      "message_count": 433,
+      "media_count": 177,
+      "avg_words_per_message": 4.3
+    }
+  },
+  "timeline": {
+    "weekly": [
+      {
+        "week": "13 Apr 2026",
+        "user1": 12,
+        "user2": 16
+      },
+      {
+        "week": "20 Apr 2026",
+        "user1": 17,
+        "user2": 18
+      },
+      {
+        "week": "27 Apr 2026",
+        "user1": 42,
+        "user2": 70
+      },
+      {
+        "week": "4 May 2026",
+        "user1": 3,
+        "user2": 1
+      },
+      {
+        "week": "11 May 2026",
+        "user1": 0,
+        "user2": 0
+      },
+      {
+        "week": "18 May 2026",
+        "user1": 0,
+        "user2": 0
+      },
+      {
+        "week": "25 May 2026",
+        "user1": 0,
+        "user2": 0
+      },
+      {
+        "week": "1 Jun 2026",
+        "user1": 0,
+        "user2": 0
+      },
+      {
+        "week": "8 Jun 2026",
+        "user1": 2,
+        "user2": 0
+      },
+      {
+        "week": "15 Jun 2026",
+        "user1": 9,
+        "user2": 12
+      },
+      {
+        "week": "22 Jun 2026",
+        "user1": 5,
+        "user2": 7
+      },
+      {
+        "week": "29 Jun 2026",
+        "user1": 23,
+        "user2": 22
+      },
+      {
+        "week": "6 Jul 2026",
+        "user1": 26,
+        "user2": 23
+      },
+      {
+        "week": "13 Jul 2026",
+        "user1": 27,
+        "user2": 35
+      },
+      {
+        "week": "20 Jul 2026",
+        "user1": 29,
+        "user2": 32
+      },
+      {
+        "week": "27 Jul 2026",
+        "user1": 0,
+        "user2": 1
+      },
+      {
+        "week": "3 Aug 2026",
+        "user1": 0,
+        "user2": 0
+      },
+      {
+        "week": "10 Aug 2026",
+        "user1": 0,
+        "user2": 0
+      },
+      {
+        "week": "17 Aug 2026",
+        "user1": 0,
+        "user2": 1
+      },
+      {
+        "week": "24 Aug 2026",
+        "user1": 54,
+        "user2": 44
+      },
+      {
+        "week": "31 Aug 2026",
+        "user1": 2,
+        "user2": 3
+      },
+      {
+        "week": "7 Sep 2026",
+        "user1": 79,
+        "user2": 63
+      },
+      {
+        "week": "14 Sep 2026",
+        "user1": 10,
+        "user2": 10
+      },
+      {
+        "week": "21 Sep 2026",
+        "user1": 0,
+        "user2": 11
+      },
+      {
+        "week": "28 Sep 2026",
+        "user1": 7,
+        "user2": 12
+      },
+      {
+        "week": "5 Oct 2026",
+        "user1": 2,
+        "user2": 7
+      },
+      {
+        "week": "12 Oct 2026",
+        "user1": 0,
+        "user2": 2
+      },
+      {
+        "week": "19 Oct 2026",
+        "user1": 0,
+        "user2": 3
+      },
+      {
+        "week": "26 Oct 2026",
+        "user1": 5,
+        "user2": 9
+      },
+      {
+        "week": "2 Nov 2026",
+        "user1": 3,
+        "user2": 6
+      },
+      {
+        "week": "9 Nov 2026",
+        "user1": 3,
+        "user2": 8
+      },
+      {
+        "week": "16 Nov 2026",
+        "user1": 5,
+        "user2": 11
+      },
+      {
+        "week": "23 Nov 2026",
+        "user1": 7,
+        "user2": 6
+      }
+    ],
+    "monthly": [
+      {
+        "month": "Apr 2026",
+        "user1": 67,
+        "user2": 75
+      },
+      {
+        "month": "May 2026",
+        "user1": 7,
+        "user2": 30
+      },
+      {
+        "month": "Jun 2026",
+        "user1": 16,
+        "user2": 22
+      },
+      {
+        "month": "Jul 2026",
+        "user1": 105,
+        "user2": 110
+      },
+      {
+        "month": "Aug 2026",
+        "user1": 54,
+        "user2": 45
+      },
+      {
+        "month": "Sep 2026",
+        "user1": 95,
+        "user2": 95
+      },
+      {
+        "month": "Oct 2026",
+        "user1": 10,
+        "user2": 24
+      },
+      {
+        "month": "Nov 2026",
+        "user1": 18,
+        "user2": 32
+      }
+    ],
+    "yearly": [
+      {
+        "year": "2026",
+        "user1": 372,
+        "user2": 433
+      }
+    ]
+  },
+  "llm_analysis": {
+    "analysis": {
+      "participants": [
+        "Rithika@atl",
+        "Neeraj kedhara"
+      ],
+      "overall_vibe": {
+        "user1": {
+          "score": 85,
+          "evidence": [
+            "Fast Call cheyyi baby asslaa eppudu mataldadhama ani waiting",
+            "Bayam avuthundhi baby",
+            "Naku nuv unte bagunnu anupisthundhi"
+          ]
+        },
+        "user2": {
+          "score": 85,
+          "evidence": [
+            "I miss you papa",
+            "Ochi hug cheskovali ani undhe naaku",
+            "Bayapadaku baby we'll manage"
+          ]
+        },
+        "summary": "The overall vibe is intensely affectionate, supportive, and deeply collaborative, though occasionally stressed by life logistics and family pressures regarding marriage biodatas."
+      },
+      "relationship_status": {
+        "status": "Committed and closely bonded partners navigating external pressures",
+        "is_redflag": false,
+        "relationship_score": 90,
+        "user1": {
+          "score": 90,
+          "evidence": [
+            "Naku nuv unte bagunnu anupisthundhi",
+            "Bayam avuthundhi baby",
+            "Fast Call cheyyi baby"
+          ],
+          "contribution": "Positive"
+        },
+        "user2": {
+          "score": 90,
+          "evidence": [
+            "Bayapadaku baby we'll manage",
+            "I miss you papa",
+            "Ochi hug cheskovali ani undhe naaku"
+          ],
+          "contribution": "Positive"
+        },
+        "main_contributors": [
+          "rithika@atl",
+          "neeraj kedhara"
+        ],
+        "positive_factors": [
+          "Constant check-ins and location sharing for safety",
+          "Deep emotional reassurance during stressful moments",
+          "Playful banter and shared teamwork"
+        ],
+        "negative_factors": [
+          "Stress surrounding family marriage expectations and biodatas",
+          "Occasional anxiety regarding future uncertainties"
+        ],
+        "summary": "The relationship is exceptionally strong, characterized by mutual care, constant communication, and weathering outside stressors together."
+      },
+      "comparisons": {
+        "more_affectionate": {
+          "user1": {
+            "score": 50,
+            "evidence": [
+              "Thank youu 😘😘"
+            ]
+          },
+          "user2": {
+            "score": 50,
+            "evidence": [
+              "😘😘😘😘",
+              "I miss you papa"
+            ]
+          },
+          "winner": "Both",
+          "summary": "Both partners regularly shower each other with kisses, terms of endearment, and expressions of miss."
+        },
+        "dry_replier": {
+          "user1": {
+            "score": 45,
+            "evidence": [
+              "Haa"
+            ]
+          },
+          "user2": {
+            "score": 55,
+            "evidence": [
+              "Yeah okay",
+              "Right"
+            ]
+          },
+          "winner": "neeraj kedhara",
+          "summary": "Neeraj occasionally drops short acknowledgments like 'Right' or 'Yeah okay', making him slightly drier at times."
+        },
+        "conversation_carrier": {
+          "user1": {
+            "score": 50,
+            "evidence": [
+              "Inka evaru unnaru",
+              "Gayathri ni adiga"
+            ]
+          },
+          "user2": {
+            "score": 50,
+            "evidence": [
+              "Oka 10k or more petti gift thiskundhama"
+            ]
+          },
+          "winner": "Both",
+          "summary": "The conversational load is evenly balanced, with both partners actively initiating topics and planning events."
+        },
+        "more_flirty": {
+          "user1": {
+            "score": 48,
+            "evidence": [
+              "Super ra bittu"
+            ]
+          },
+          "user2": {
+            "score": 52,
+            "evidence": [
+              "Inka hottie"
+            ]
+          },
+          "winner": "neeraj kedhara",
+          "summary": "Neeraj sneaks in light flirty comments like calling Rithika a hottie."
+        },
+        "more_caring": {
+          "user1": {
+            "score": 50,
+            "evidence": [
+              "Hello Kindha net radamledhu nuv podukuntava"
+            ]
+          },
+          "user2": {
+            "score": 50,
+            "evidence": [
+              "Phone lo charge undhi kadha",
+              "Feel kaaku"
+            ]
+          },
+          "winner": "Both",
+          "summary": "Both show profound care by tracking travel safety, asking about meals, and ensuring rest."
+        },
+        "more_apologetic": {
+          "user1": {
+            "score": 50,
+            "evidence": []
+          },
+          "user2": {
+            "score": 50,
+            "evidence": []
+          },
+          "winner": "Both",
+          "summary": "Formal apologies are virtually absent as conflicts are rare and minor."
+        },
+        "more_supportive": {
+          "user1": {
+            "score": 50,
+            "evidence": [
+              "Nuv unte bagunnu anupisthundhi"
+            ]
+          },
+          "user2": {
+            "score": 50,
+            "evidence": [
+              "Bayapadaku baby we'll manage"
+            ]
+          },
+          "winner": "Both",
+          "summary": "They provide immense mutual support, especially when dealing with anxiety-inducing family biodata situations."
+        },
+        "more_initiative": {
+          "user1": {
+            "score": 50,
+            "evidence": [
+              "Min amount pedhamaa"
+            ]
+          },
+          "user2": {
+            "score": 50,
+            "evidence": [
+              "Oka 10k or more petti gift thiskundhama"
+            ]
+          },
+          "winner": "Both",
+          "summary": "Both partners take turns initiating plans, gifts, and logistics."
+        },
+        "emotional_openness": {
+          "user1": {
+            "score": 50,
+            "evidence": [
+              "Bayam avuthundhi baby"
+            ]
+          },
+          "user2": {
+            "score": 50,
+            "evidence": [
+              "I miss you papa",
+              "Ochi hug cheskovali ani undhe naaku"
+            ]
+          },
+          "winner": "Both",
+          "summary": "Both freely admit their fears, stresses, and deep affection for one another."
+        },
+        "humor": {
+          "user1": {
+            "score": 50,
+            "evidence": [
+              "Tirupati velli gundu kottinchukunta"
+            ]
+          },
+          "user2": {
+            "score": 50,
+            "evidence": [
+              "Fuck you"
+            ]
+          },
+          "winner": "Both",
+          "summary": "They share a playful, witty rapport with humorous exaggerations and dry jokes."
+        }
+      },
+      "affection_analysis": {
+        "user1": {
+          "score": 85,
+          "evidence": [
+            "Thank youu 😘😘",
+            "I miss you too",
+            "Fast Call cheyyi baby asslaa eppudu mataldadhama ani waiting"
+          ]
+        },
+        "user2": {
+          "score": 90,
+          "evidence": [
+            "😘😘😘😘",
+            "I miss you papa",
+            "Ochi hug cheskovali ani undhe naaku"
+          ]
+        },
+        "summary": "Affection is freely expressed through frequent kisses, endearing nicknames like 'baby' and 'papa', and expressions of longing."
+      },
+      "affection_stats": {
+        "user1": {
+          "love_you": 0,
+          "miss_you": 1,
+          "like_you": 0,
+          "compliments": 2,
+          "romantic_messages": 5,
+          "caring_messages": 12,
+          "nicknames": 15,
+          "flirting": 2
+        },
+        "user2": {
+          "love_you": 1,
+          "miss_you": 2,
+          "like_you": 0,
+          "compliments": 3,
+          "romantic_messages": 8,
+          "caring_messages": 15,
+          "nicknames": 20,
+          "flirting": 5
+        }
+      },
+      "emoji_analysis": {
+        "user1": {
+          "score": 80,
+          "evidence": [
+            "Thank youu 😘😘",
+            "😂😂😂"
+          ],
+          "total_emojis": 25,
+          "unique_emojis": 5,
+          "most_used": [
+            "😘",
+            "😂",
+            "♥️"
+          ]
+        },
+        "user2": {
+          "score": 85,
+          "evidence": [
+            "😘😘😘😘",
+            "😂😂😂"
+          ],
+          "total_emojis": 35,
+          "unique_emojis": 6,
+          "most_used": [
+            "😘",
+            "😂",
+            "🤦"
+          ]
+        },
+        "most_used_overall": "😘",
+        "summary": "Emojis are used warmly to punctuate affectionate check-ins, laughs, and playful moments."
+      },
+      "communication_analysis": {
+        "user1": {
+          "score": 90,
+          "evidence": [
+            "Fast Call cheyyi baby asslaa eppudu mataldadhama ani waiting",
+            "Bayam avuthundhi baby"
+          ]
+        },
+        "user2": {
+          "score": 90,
+          "evidence": [
+            "Bayapadaku baby we'll manage",
+            "Call me every 5 mins"
+          ]
+        },
+        "summary": "Communication is prompt, highly frequent, and transparent, with constant updates on travel, work, and family matters."
+      },
+      "emotional_analysis": {
+        "happiness": {
+          "user1": {
+            "score": 80,
+            "evidence": [
+              "Super ra bittu",
+              "Thank youu 😘😘"
+            ]
+          },
+          "user2": {
+            "score": 80,
+            "evidence": [
+              "Abhaaa happiness ki mind passwords anni egiripoyinai",
+              "Baagunname iddharam"
+            ]
+          },
+          "summary": "Moments of shared joy, successful phone calls, and quality time bring genuine elation to both partners."
+        },
+        "anger": {
+          "user1": {
+            "score": 10,
+            "evidence": [
+              "Kopam em techukole ga"
+            ]
+          },
+          "user2": {
+            "score": 10,
+            "evidence": [
+              "WTF"
+            ]
+          },
+          "summary": "Anger is virtually non-existent between the two, with 'WTF' used purely in shock regarding outside events rather than interpersonal conflict."
+        },
+        "sadness": {
+          "user1": {
+            "score": 40,
+            "evidence": [
+              "Bayam avuthundhi baby",
+              "Tirupati velli gundu kottinchukunta"
+            ]
+          },
+          "user2": {
+            "score": 30,
+            "evidence": [
+              "Thinabuddhi avvatle"
+            ]
+          },
+          "summary": "Sadness or stress manifests primarily as anxiety over external pressures like family expectations and marriage matchmaking."
+        }
+      },
+      "conflict_analysis": {
+        "user1": {
+          "initiated": 0,
+          "escalated": 0,
+          "deescalated": 1,
+          "resolved": 1,
+          "apologized": 0,
+          "unresolved": 0,
+          "evidence": [
+            "Lyt le baa matladara"
+          ]
+        },
+        "user2": {
+          "initiated": 0,
+          "escalated": 0,
+          "deescalated": 1,
+          "resolved": 1,
+          "apologized": 0,
+          "unresolved": 0,
+          "evidence": [
+            "Bayapadaku baby we'll manage"
+          ]
+        },
+        "total_conflicts": 0,
+        "summary": "There are no direct arguments or conflicts between the partners; they act as a unified team against external stressors."
+      },
+      "green_flags": [
+        {
+          "title": "Constant Safety and Travel Tracking",
+          "user1": {
+            "score": 90,
+            "evidence": [
+              "location: https://maps.google.com/?q=16.7194668,81.8951736",
+              "Just incase"
+            ]
+          },
+          "user2": {
+            "score": 90,
+            "evidence": [
+              "Call me every 5 mins",
+              "Location pettu"
+            ]
+          },
+          "contributors": [
+            "rithika@atl",
+            "neeraj kedhara"
+          ],
+          "summary": "Both partners proactively share live locations and check in during travels to ensure each other's safety."
+        },
+        {
+          "title": "Emotional Reassurance",
+          "user1": {
+            "score": 85,
+            "evidence": [
+              "Naku nuv unte bagunnu anupisthundhi"
+            ]
+          },
+          "user2": {
+            "score": 90,
+            "evidence": [
+              "Bayapadaku baby we'll manage",
+              "Feel kaaku"
+            ]
+          },
+          "contributors": [
+            "neeraj kedhara"
+          ],
+          "summary": "Neeraj consistently reassures Rithika during high-stress family situations, easing her anxiety."
+        }
+      ],
+      "red_flags": [],
+      "key_observations": [
+        {
+          "title": "Navigating External Matchmaking Stress",
+          "description": "The couple deals with the heavy stress of family biodatas and marriage expectations from outsiders, handling it together with anxious humor and mutual support.",
+          "is_redflag": false,
+          "user1_evidence": [
+            "Bayam avuthundhi baby",
+            "Tirupati velli gundu kottinchukunta"
+          ],
+          "user2_evidence": [
+            "Bayapadaku baby we'll manage"
+          ]
+        }
+      ],
+      "final_verdict": {
+        "status": "Deeply connected and supportive partnership",
+        "is_redflag": false,
+        "summary": "Rithika and Neeraj share a loving, highly communicative relationship built on mutual trust, constant check-ins, and teamwork, successfully supporting one another through stressful life events.",
+        "main_strength": "Unwavering emotional support and constant communication",
+        "main_challenge": "Managing outside family pressures and marriage expectations"
+      }
+    },
+    "user_mapping": {
+      "user1": "Rithika@atl",
+      "user2": "Neeraj kedhara"
+    }
+  }
+}

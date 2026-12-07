@@ -25,7 +25,8 @@ def main() -> None:
 
     output = {
         "stats": parsed.stats,
-        "analysis": analysis.model_dump(),
+        "timeline": parsed.timeline,
+        "llm_analysis": analysis.model_dump(),
     }
 
     print(json.dumps(output, indent=2, ensure_ascii=False))
